@@ -1,1 +1,1 @@
-"# Heuristic_bug_algorithm_for_dynamic_environments" 
+Combination of a heuristic function and bug algorithm for dynamic environments 
